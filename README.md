@@ -95,3 +95,6 @@ npx hardhat test
 
 # Deploy to local network
 npx hardhat run scripts/deploy.js --network localhost
+##contract
+![WhatsApp Image 2025-09-10 at 14 39 55_39782cd1](https://github.com/user-attachments/assets/8bdbb045-d79f-469d-ae01-a36daf8e34eb)
+
