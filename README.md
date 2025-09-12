@@ -78,23 +78,7 @@ Our vision is to create a censorship-resistant, user-owned social media ecosyste
 - Hardhat development environment
 - MetaMask or similar Web3 wallet
 
-### Installation
-```bash
-# Clone the repository
-git clone https://github.com/your-username/metamob.git
-cd metamob
+### contract
+![WhatsApp Image 2025-09-10 at 14 39 55_39782cd1](https://github.com/user-attachments/assets/3373604a-6f11-4476-8ba6-eefd289f24a5)
 
-# Install dependencies
-npm install
-
-# Compile contracts
-npx hardhat compile
-
-# Run tests
-npx hardhat test
-
-# Deploy to local network
-npx hardhat run scripts/deploy.js --network localhost
-##contract
-![WhatsApp Image 2025-09-10 at 14 39 55_39782cd1](https://github.com/user-attachments/assets/8bdbb045-d79f-469d-ae01-a36daf8e34eb)
 
